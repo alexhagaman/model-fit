@@ -1,5 +1,7 @@
 # model-fit
 
+![model-fit preview](./preview.png)
+
 Minimal, zero-backend LLM decision matrix, Pareto-frontier visualizer, and Python ranking CLI.
 
 ## Live Demo
