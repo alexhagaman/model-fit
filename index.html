@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <title>model-fit</title>
+  <link rel="stylesheet" href="./src/style.css" />
+</head>
+<body>
+  <header>
+    <div>
+      <h1>model-fit</h1>
+      <p class="subtitle">Weighted LLM decision matrix, Pareto frontier &amp; sensitivity analyzer</p>
+    </div>
+    <div class="controls">
+      <label class="btn" for="csv-input">Load CSV</label>
+      <input id="csv-input" type="file" accept=".csv" hidden />
+      <select id="preset-select" aria-label="Select workload preset">
+        <option value="balanced">Preset: Balanced</option>
+        <option value="agents">Preset: Agentic Tool Use</option>
+        <option value="extraction">Preset: High-Volume Extraction</option>
+        <option value="selfhosted">Preset: Self-Hosted / Air-Gapped</option>
+      </select>
+    </div>
+  </header>
+
+  <section id="scorecard" class="scorecard"></section>
+
+  <section class="grid">
+    <div class="panel">
+      <div class="panel-title">Workload Priority Weights (0–5)</div>
+      <div id="weights-view" class="panel-body"></div>
+      <div class="sensitivity-box" id="sensitivity-view"></div>
+    </div>
+
+    <div class="panel">
+      <div class="panel-title">Ranked Models &amp; Score Breakdown</div>
+      <div id="ranking-view" class="panel-body"></div>
+    </div>
+  </section>
+
+  <section class="panel table-panel">
+    <div class="panel-title">Head-to-Head Criterion Matrix (0–100 scale)</div>
+    <div id="matrix-view" class="panel-body"></div>
+  </section>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

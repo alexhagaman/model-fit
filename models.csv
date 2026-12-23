@@ -1,0 +1,6 @@
+name,reasoning,json,speed,context,price,open_weights
+Frontier-Reasoner (API),96,94,52,92,32,0
+Balanced-Flagship (API),90,95,74,88,62,0
+Fast-Mini (API),76,88,96,78,95,0
+Open-70B-Instruct,86,85,60,75,78,100
+Open-8B-Quantized,68,79,92,68,96,100
